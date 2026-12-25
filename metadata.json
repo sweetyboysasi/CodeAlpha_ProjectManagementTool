@@ -1,0 +1,6 @@
+{
+  "name": "TASKORA",
+  "description": "Smart project management platform to plan, collaborate, and achieve with Kanban boards, real-time updates, and team workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
